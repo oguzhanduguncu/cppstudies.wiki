@@ -65,11 +65,13 @@ işleyemezdi.
                             v
                           RAM
 
-  Cache   Core'a Özel mi          Tüm CPU'da Ortak mı
-  ------- ----------------------- ---------------------
-  L1      ✅ Evet                 ❌ Hayır
-  L2      ✅ Evet (çoğu mimari)   ❌ Hayır
-  L3      ❌ Hayır                ✅ Evet
+| Cache  | Tür     | Core’a Özel mi | Tüm CPU’da Ortak mı | Tipik Gecikme (Cycle) | Tipik Boyut |
+|--------|---------|----------------|----------------------|------------------------|-------------|
+| L1     | L1I     | ✅ Evet        | ❌ Hayır             | ~1–2 cycle            | 32 KB       |
+| L1     | L1D     | ✅ Evet        | ❌ Hayır             | ~3–4 cycle            | 32 KB       |
+| L2     | Unified | ✅ Evet        | ❌ Hayır             | ~10–14 cycle          | 256 KB – 1 MB |
+| L3     | Unified | ❌ Hayır       | ✅ Evet              | ~35–50 cycle          | 8 MB – 64 MB |
+| RAM    | —       | ❌ Hayır       | ✅ Evet              | ~150–300+ cycle       | GB seviyesi |
 
 ------------------------------------------------------------------------
 
