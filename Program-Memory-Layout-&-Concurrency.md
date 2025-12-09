@@ -136,14 +136,14 @@ void f() {
 
 ## Kısa Özet Tablosu
 
-*   Alan      Sıfırlı mı   Paylaşımlı mı   Thread-Safe Başlangıç
-*   --------- ------------ --------------- -----------------------
-*   .text     Evet         Evet            Evet
-*   .rodata   Evet         Evet            Evet
-*   .data     Evet         Evet            Evet
-*   .bss      Evet         Evet            Evet
-*   heap      Hayır        Evet            Hayır
-*   stack     Hayır        Hayır           Hayır
+  Alan      Sıfırlı mı   Paylaşımlı mı   Thread-Safe Başlangıç \
+  --------- ------------ --------------- -----------------------
+  .text     Evet         Evet            Evet                  \
+  .rodata   Evet         Evet            Evet                  \ 
+  .data     Evet         Evet            Evet                  \
+  .bss      Evet         Evet            Evet                  \
+  heap      Hayır        Evet            Hayır                 \
+  stack     Hayır        Hayır           Hayır                 \
 
 ------------------------------------------------------------------------
 
